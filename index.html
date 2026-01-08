@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accademia di Idunn - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ACCADEMIA MILITARE DI IDUNN</h1>
+        <p>Circolo Galattico Definito - Dipartimento Istruzione</p>
+    </header>
+
+    <div class="container">
+        <section class="login-box">
+            <h2>Accesso Gestionale</h2>
+            <p style="font-size: 0.8rem; color: #888; margin-bottom: 20px;">
+                Identificarsi per accedere ai moduli integrati.
+            </p>
+
+            <form action="check_login.php" method="POST">
+                <div class="input-group">
+                    <label for="username">Matricola / Username</label>
+                    <input type="text" id="username" name="username" required placeholder="Inserisci username">
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="********">
+                </div>
+
+                <button type="submit">Autenticazione</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>Sistema di Sessione: <strong>CELIN_SID</strong></p>
+        <p>© 2025 Dipartimento del Progresso - Prof.ssa Galasia Seridaen</p>
+    </footer>
+
+</body>
+</html>
