@@ -1,0 +1,103 @@
+/* Palette Colori: Blu Militare, Grigio Acciaio, Ciano per i dettagli */
+:root {
+    --primary-bg: #1a1c20;
+    --secondary-bg: #25282e;
+    --accent-color: #00d4ff;
+    --text-color: #e0e0e0;
+    --border-color: #3f444d;
+    --danger: #ff4d4d;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--secondary-bg);
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 2px solid var(--accent-color);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin: 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+}
+
+/* Container principale per il Login o i contenuti */
+.container {
+    background-color: var(--secondary-bg);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-top: 50px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Form di Login */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 0.9rem;
+    color: var(--accent-color);
+}
+
+input[type="text"], input[type="password"] {
+    background: #111;
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    color: white;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+button {
+    background-color: var(--accent-color);
+    color: #000;
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0099bb;
+    filter: brightness(1.2);
+}
+
+/* Messaggi di errore o stato */
+.error {
+    color: var(--danger);
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+}
+
+footer {
+    margin-top: auto;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: #666;
+}
